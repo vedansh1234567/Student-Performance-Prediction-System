@@ -28,7 +28,9 @@ Typical data points used:
 - Improved academic planning and resource allocation.
 - Enhanced student engagement through personalized support.
 - Better communication between teachers, parents, and administrators.
-
+- 
+@ Brief Description of technologies used
+ 
 - Python 🐍: A versatile programming language widely used for data analysis, machine learning, web development, and automation.
 - Pandas 📊: A Python library for data manipulation and analysis, offering powerful data structures like DataFrames for handling tabular data.
 - NumPy ➗: A fundamental library for numerical computing in Python, providing support for arrays, matrices, and high-performance mathematical operations.
